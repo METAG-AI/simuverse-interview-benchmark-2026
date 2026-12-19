@@ -30,7 +30,7 @@ Strictly anonymized, zero-PII first-party empirical benchmark of **963 completed
 
 ## Quick Start: Local Offline STAR Answer Auditor (`star_audit.py`)
 
-Zero external dependencies (Python 3.9+ stdlib only):
+Zero external dependencies (Python 3.10+ stdlib only):
 
 ```bash
 # Positional argument
