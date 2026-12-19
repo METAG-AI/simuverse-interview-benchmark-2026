@@ -1,0 +1,13 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Dataset: Simuverse 2026 Voice Mock Interview & Negotiation Benchmark (N = 963)
+Publisher: Simuverse Research (https://simuverse.ai/research/ai-mock-interview-benchmark-2026/)
+
+You are free to:
+- Share: copy and redistribute the dataset files in data/ in any medium or format for any purpose, even commercially.
+- Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to Simuverse Research with a link to https://simuverse.ai/research/ai-mock-interview-benchmark-2026/, provide a link to the license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode

@@ -1,0 +1,15 @@
+category,metric,count,denominator,percent
+failure_mode,unclear_individual_ownership,488,963,50.7
+failure_mode,anchoring_or_tradeoff_clarity_gap,461,963,47.9
+failure_mode,lacked_concrete_metrics_or_examples,407,963,42.3
+failure_mode,zero_numeric_proof_in_en_transcript,226,560,40.4
+failure_mode,softening_under_pushback,285,963,29.6
+failure_mode,audible_hedging_in_en_transcript,132,560,23.6
+failure_mode,conciseness_or_structure_gap,238,963,24.7
+failure_mode,under_12_words_per_turn_avg,512,901,56.8
+scenario,"Salary, Raise & Promotion Negotiation",409,963,42.5
+scenario,"Job & Behavioral Interviews",201,963,20.9
+scenario,"Sales & Client Discount Pushback",155,963,16.1
+scenario,"HR / Difficult Leadership News",83,963,8.6
+scenario,"US Consular / Visa Interviews",68,963,7.1
+scenario,"Startup Investor Pitch Q&A",40,963,4.2

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "2026 Voice Mock Interview & Negotiation Benchmark (N = 963) + Local STAR Answer Auditor"
+message: "If you cite this benchmark dataset or use star_audit.py in research, teaching, or articles, please cite it as below."
+type: dataset
+authors:
+  - name: "Simuverse Research"
+    website: "https://simuverse.ai"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/METAG-AI/simuverse-interview-benchmark-2026"
+url: "https://simuverse.ai/research/ai-mock-interview-benchmark-2026/"
+abstract: >-
+  Strictly anonymized, zero-PII aggregate empirical benchmark of 963 completed
+  live AI voice mock interviews and salary negotiations (334 unique participants,
+  901 parsed transcripts, 560 substantive English transcripts >= 15 words),
+  quantifying spoken failure modes including unclear individual ownership
+  (50.7%), weak anchoring/tradeoff framing (47.9%), missing concrete metrics
+  (42.3% / 40.4% zero numeric proof), verbal hedging under pushback (29.6% /
+  23.6% explicit softeners), and under-explanation (<12 words/turn in 56.8% of
+  calls), paired with an MIT-licensed zero-dependency Python STAR answer auditor.
+keywords:
+  - mock-interview
+  - salary-negotiation
+  - behavioral-interview
+  - star-method
+  - voice-ai
+  - benchmark-dataset
+  - career-readiness
+  - communication-analytics

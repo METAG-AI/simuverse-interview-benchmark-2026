@@ -1,0 +1,113 @@
+{
+  "title": "Simuverse 2026 Voice Mock Interview & Negotiation Benchmark",
+  "published": "2026-12-17",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "source_url": "https://simuverse.ai/research/ai-mock-interview-benchmark-2026/",
+  "privacy": "Strictly anonymized aggregate counts; zero PII, zero individual quotes.",
+  "sample": {
+    "completed_reports": 963,
+    "unique_participants": 334,
+    "single_session_participants": 257,
+    "repeat_participants": 77,
+    "parsed_transcripts": 901,
+    "substantive_english_transcripts_ge_15w": 560,
+    "median_user_turns": 3,
+    "avg_user_turns": 4.1,
+    "median_user_words": 31,
+    "avg_user_words": 42.4,
+    "languages": {
+      "en": 730,
+      "zh": 188,
+      "es": 34,
+      "ja": 11
+    }
+  },
+  "failure_modes": [
+    {
+      "metric": "unclear_individual_ownership",
+      "count": 488,
+      "denominator": 963,
+      "percent": 50.7
+    },
+    {
+      "metric": "anchoring_or_tradeoff_clarity_gap",
+      "count": 461,
+      "denominator": 963,
+      "percent": 47.9
+    },
+    {
+      "metric": "lacked_concrete_metrics_or_examples",
+      "count": 407,
+      "denominator": 963,
+      "percent": 42.3
+    },
+    {
+      "metric": "zero_numeric_proof_in_en_transcript",
+      "count": 226,
+      "denominator": 560,
+      "percent": 40.4
+    },
+    {
+      "metric": "softening_under_pushback",
+      "count": 285,
+      "denominator": 963,
+      "percent": 29.6
+    },
+    {
+      "metric": "audible_hedging_in_en_transcript",
+      "count": 132,
+      "denominator": 560,
+      "percent": 23.6
+    },
+    {
+      "metric": "conciseness_or_structure_gap",
+      "count": 238,
+      "denominator": 963,
+      "percent": 24.7
+    },
+    {
+      "metric": "under_12_words_per_turn_avg",
+      "count": 512,
+      "denominator": 901,
+      "percent": 56.8
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "Salary, Raise & Promotion Negotiation",
+      "count": 409,
+      "denominator": 963,
+      "percent": 42.5
+    },
+    {
+      "scenario": "Job & Behavioral Interviews",
+      "count": 201,
+      "denominator": 963,
+      "percent": 20.9
+    },
+    {
+      "scenario": "Sales & Client Discount Pushback",
+      "count": 155,
+      "denominator": 963,
+      "percent": 16.1
+    },
+    {
+      "scenario": "HR / Difficult Leadership News",
+      "count": 83,
+      "denominator": 963,
+      "percent": 8.6
+    },
+    {
+      "scenario": "US Consular / Visa Interviews",
+      "count": 68,
+      "denominator": 963,
+      "percent": 7.1
+    },
+    {
+      "scenario": "Startup Investor Pitch Q&A",
+      "count": 40,
+      "denominator": 963,
+      "percent": 4.2
+    }
+  ]
+}
