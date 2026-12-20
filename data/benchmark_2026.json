@@ -3,6 +3,8 @@
   "published": "2026-12-17",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "source_url": "https://simuverse.ai/research/ai-mock-interview-benchmark-2026/",
+  "doi": "10.5281/zenodo.25441517",
+  "zenodo_url": "https://zenodo.org/records/25441517",
   "github_repo": "https://github.com/METAG-AI/simuverse-interview-benchmark-2026",
   "huggingface_dataset": "https://huggingface.co/datasets/tony-meta/benchmark_2026",
   "privacy": "Strictly anonymized aggregate counts; zero PII, zero individual quotes.",

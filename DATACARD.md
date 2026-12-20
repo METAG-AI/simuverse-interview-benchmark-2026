@@ -30,6 +30,7 @@ This dataset provides strictly anonymized, aggregate empirical statistics from *
 It quantifies the most frequent spoken failure modes candidates exhibit under live conversational interruption and skeptical follow-up pressure.
 
 - **Canonical Study:** https://simuverse.ai/research/ai-mock-interview-benchmark-2026/
+- **Permanent Academic DOI (Zenodo):** https://doi.org/10.5281/zenodo.25441517
 - **GitHub Repository & CLI:** https://github.com/METAG-AI/simuverse-interview-benchmark-2026
 - **Hugging Face Dataset:** https://huggingface.co/datasets/tony-meta/benchmark_2026
 - **Live CSV:** https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.csv

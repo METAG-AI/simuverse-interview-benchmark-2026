@@ -1,6 +1,7 @@
 # 2026 Voice Mock Interview & Negotiation Benchmark (N = 963) + Local STAR Answer Auditor
 
 [![CI](https://github.com/METAG-AI/simuverse-interview-benchmark-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/METAG-AI/simuverse-interview-benchmark-2026/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25441517.svg)](https://doi.org/10.5281/zenodo.25441517)
 [![Hugging Face Dataset](https://img.shields.io/badge/🤗%20Hugging%20Face-tony--meta%2Fbenchmark__2026-FFD21E.svg)](https://huggingface.co/datasets/tony-meta/benchmark_2026)
 [![License: MIT (Code)](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0 (Data)](https://img.shields.io/badge/Data-CC%20BY%204.0-gold.svg)](https://creativecommons.org/licenses/by/4.0/)
@@ -8,6 +9,7 @@
 Strictly anonymized, zero-PII first-party empirical benchmark of **963 completed live AI voice mock interviews & salary negotiations** (`334` unique participants, `901` parsed transcripts, `560` substantive English transcripts ≥ 15 words), paired with a lightweight, zero-dependency Python CLI (**`star_audit.py`**) to audit spoken STAR behavioral answers offline.
 
 - **Full Interactive Study & Charts:** https://simuverse.ai/research/ai-mock-interview-benchmark-2026/
+- **Permanent Academic DOI (Zenodo):** https://doi.org/10.5281/zenodo.25441517 (`10.5281/zenodo.25441517`)
 - **Hugging Face Dataset (`CC BY 4.0`, ML Croissant):** https://huggingface.co/datasets/tony-meta/benchmark_2026
 - **Press, Open Data & `.edu` Career Resource Kit:** https://simuverse.ai/press/
 - **Browser STAR Builder & 140-WPM Auditor (Free, No Sign-Up):** https://simuverse.ai/tools/star-answer-builder/
@@ -100,8 +102,9 @@ Use GitHub's **"Cite this repository"** sidebar button (powered by [`CITATION.cf
   title        = {2026 Voice Mock Interview \& Negotiation Benchmark: Analysis of 963 Live AI Rehearsals},
   year         = {2026},
   month        = dec,
-  publisher    = {Simuverse},
-  url          = {https://github.com/METAG-AI/simuverse-interview-benchmark-2026},
+  publisher    = {Zenodo / Simuverse},
+  doi          = {10.5281/zenodo.25441517},
+  url          = {https://doi.org/10.5281/zenodo.25441517},
   howpublished = {\url{https://simuverse.ai/research/ai-mock-interview-benchmark-2026/}},
   note         = {Anonymized aggregate dataset (N=963), CC BY 4.0}
 }
