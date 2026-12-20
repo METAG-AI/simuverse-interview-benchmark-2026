@@ -4,6 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "source_url": "https://simuverse.ai/research/ai-mock-interview-benchmark-2026/",
   "github_repo": "https://github.com/METAG-AI/simuverse-interview-benchmark-2026",
+  "huggingface_dataset": "https://huggingface.co/datasets/tony-meta/benchmark_2026",
   "privacy": "Strictly anonymized aggregate counts; zero PII, zero individual quotes.",
   "sample": {
     "completed_reports": 963,

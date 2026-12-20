@@ -31,6 +31,7 @@ It quantifies the most frequent spoken failure modes candidates exhibit under li
 
 - **Canonical Study:** https://simuverse.ai/research/ai-mock-interview-benchmark-2026/
 - **GitHub Repository & CLI:** https://github.com/METAG-AI/simuverse-interview-benchmark-2026
+- **Hugging Face Dataset:** https://huggingface.co/datasets/tony-meta/benchmark_2026
 - **Live CSV:** https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.csv
 - **Live JSON:** https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.json
 - **License:** CC BY 4.0 (`data/*`), MIT (`star_audit.py`)
