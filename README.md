@@ -55,7 +55,7 @@ python3 star_audit.py --file my_star_answer.txt --strict
 echo "I cut build times by 45%..." | python3 star_audit.py
 ```
 
-A standalone zero-dependency browser UI is also included at [`docs/index.html`](docs/index.html) (ready for GitHub Pages).
+**Live Zero-Dependency Browser Auditor (GitHub Pages):** https://metag-ai.github.io/simuverse-interview-benchmark-2026/ (source: [`docs/index.html`](docs/index.html)).
 
 Or import in Python:
 
