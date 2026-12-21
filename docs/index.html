@@ -3,12 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STAR Answer Auditor &amp; 2026 Voice Interview Benchmark (N=963) · Simuverse Research</title>
-<meta name="description" content="Free offline-ready STAR behavioral interview answer auditor (140 WPM pacing, I vs. We ownership, numeric proof, hedge detection) backed by Simuverse's CC BY 4.0 benchmark of 963 live AI voice rehearsals.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Free STAR Answer Checker &amp; Printable Interview Worksheet | Simuverse</title>
+<meta name="description" content="Practice a behavioral interview answer in English. Estimate speaking time, see a before-and-after example and print a blank STAR worksheet for partner practice.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free STAR Answer Checker &amp; Printable Interview Worksheet">
+<meta property="og:description" content="Turn a team story into a clear example of your contribution. Practice with a partner or check your draft in your browser.">
+<meta property="og:url" content="https://metag-ai.github.io/simuverse-interview-benchmark-2026/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230A090D%27/%3E%3Ctext x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-family=%27system-ui,sans-serif%27 font-size=%2718%27 font-weight=%27700%27 fill=%27%23E9CF8F%27%3ES%3C/text%3E%3C/svg%3E">
-<link rel="canonical" href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/">
+<link rel="canonical" href="https://metag-ai.github.io/simuverse-interview-benchmark-2026/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Simuverse STAR Answer Auditor (Open Benchmark Demo)","applicationCategory":"EducationalApplication","operatingSystem":"Web","url":"https://metag-ai.github.io/simuverse-interview-benchmark-2026/","sameAs":"https://simuverse.ai/tools/star-answer-builder/","isAccessibleForFree":true,"license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Simuverse","url":"https://simuverse.ai","sameAs":["https://github.com/METAG-AI/simuverse-interview-benchmark-2026","https://huggingface.co/datasets/tony-meta/benchmark_2026","https://doi.org/10.5281/zenodo.25441517","https://apps.apple.com/app/id6756171550"]}},{"@type":"Dataset","name":"Simuverse 2026 Voice Mock Interview & Negotiation Benchmark (N=963)","description":"Strictly anonymized aggregate failure-mode rates across 963 completed live AI voice mock interviews and salary negotiations (334 unique participants, 901 parsed transcripts, 560 substantive English transcripts).","identifier":"https://doi.org/10.5281/zenodo.25441517","url":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/","license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.json"}]}]}
+{
+  "@context":"https://schema.org",
+  "@graph":[{
+  "@type":"WebApplication",
+  "name":"Simuverse STAR Answer Checker",
+  "applicationCategory":"EducationalApplication",
+  "operatingSystem":"Web",
+  "url":"https://metag-ai.github.io/simuverse-interview-benchmark-2026/",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+  "publisher":{"@type":"Organization","name":"Simuverse","url":"https://simuverse.ai/"}
+  },{
+    "@type":"Dataset",
+    "name":"Simuverse 2026 Voice Mock Interview & Negotiation Benchmark",
+    "description":"Aggregate counts from 963 voice rehearsals, including 201 job or behavioral interviews. No hiring outcomes.",
+    "identifier":"https://doi.org/10.5281/zenodo.25441517",
+    "url":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/",
+    "license":"https://creativecommons.org/licenses/by/4.0/",
+    "distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/METAG-AI/simuverse-interview-benchmark-2026/main/data/benchmark_2026.csv"}
+  }]
+}
 </script>
 <style>
 :root{--bg:#0A090D;--card:#14121A;--line:rgba(255,255,255,.1);--line2:rgba(233,207,143,.32);--text:#F5F2EB;--body:#C8C2B8;--muted:#948D82;--gold:#E9CF8F;--ok:#9CE0B9;--warn:#F3C2C8;--ui:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
@@ -21,19 +46,27 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 .nav{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px}
 h1{font-size:clamp(28px,4.4vw,42px);line-height:1.14;margin:28px 0 12px;letter-spacing:-.02em}
 .lead{color:var(--body);font-size:16px;max-width:66ch;margin:0 0 22px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
-.pill{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:12.5px;color:var(--body)}
-.pill strong{color:var(--gold);margin-right:4px}
+html{scroll-padding-top:1em}
+.grid>*{min-width:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#worksheet{scroll-margin-top:10px}
+dt{margin-top:12px;color:var(--gold);font-weight:600}
+dd{margin:0;color:var(--body)}
+details{margin-top:24px}
+summary{cursor:pointer;font-weight:600}
+details p{max-width:76ch;color:var(--body)}
+.print-only{display:none}
 .grid{display:grid;gap:20px}
 @media(min-width:820px){.grid{grid-template-columns:1.15fr .85fr;align-items:start}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .card.hi{border-color:var(--line2)}
 h2{font-size:19px;margin:0 0 10px}
 .sub{color:var(--muted);font-size:13.5px;margin:0 0 14px}
-textarea{width:100%;min-height:150px;padding:14px;border-radius:12px;border:1px solid var(--line);background:#0D0B12;color:var(--text);font:400 14.5px/1.55 var(--ui);resize:vertical}
-textarea:focus{outline:none;border-color:var(--gold)}
+textarea{width:100%;min-height:190px;padding:14px;border-radius:12px;border:1px solid var(--line);background:#0D0B12;color:var(--text);font:400 16px/1.55 var(--ui);resize:vertical}
+textarea:focus{border-color:var(--gold)}
+.row[hidden]{display:none}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
-button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line2);background:rgba(233,207,143,.12);color:var(--gold);font:600 13.5px var(--ui);cursor:pointer}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--line2);background:rgba(233,207,143,.12);color:var(--gold);font:600 13.5px var(--ui);cursor:pointer}
 button:hover,.btn:hover{background:rgba(233,207,143,.22);text-decoration:none}
 .btn.primary{background:var(--gold);color:#120F0A;border-color:var(--gold)}
 .btn.primary:hover{background:#f3deaa}
@@ -45,17 +78,20 @@ button.sec,.btn.sec{background:transparent;border-color:var(--line);color:var(--
 .kpi b{display:block;font-size:21px;margin-top:2px;font-variant-numeric:tabular-nums}
 .flags{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .flags li{padding:10px 12px;border-radius:11px;font-size:13.5px;border:1px solid var(--line)}
-.flags li.ok{border-color:rgba(156,224,185,.4);background:rgba(156,224,185,.08);color:var(--ok)}
-.flags li.warn{border-color:rgba(243,194,200,.35);background:rgba(243,194,200,.07);color:var(--warn)}
-.bars{display:grid;gap:12px;margin-top:12px}
-.bar-row{display:grid;gap:4px}
-.bar-head{display:flex;justify-content:space-between;gap:10px;font-size:13px}
-.bar-head b{color:var(--gold);font-variant-numeric:tabular-nums}
-.track{height:8px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
-.fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#bfa05b,var(--gold))}
-pre{margin:12px 0 0;padding:14px;border-radius:12px;background:#0D0B12;border:1px solid var(--line);overflow:auto;font:400 12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#DDD7CC}
+
 .cta-box{margin-top:24px;padding:24px;border-radius:18px;border:1px solid var(--line2);background:radial-gradient(120% 90% at 100% 0%,rgba(233,207,143,.1),var(--card) 68%);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
 footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media print{
+  @page{margin:16mm}
+  body{background:white;color:black;font:12pt/1.4 system-ui}
+  .wrap{padding:0}
+  .wrap>:not(.grid),.grid>:not(#worksheet),#worksheet .row,#copied{display:none}
+  .grid,.print-only{display:block}
+  #worksheet{border:0;padding:0;background:white}
+  dt,dd,.print-only{color:black}
+  dd{padding-bottom:16mm;border-bottom:1px solid #888}
+  h2{font-size:20pt}
+}
 </style>
 </head>
 <body>
@@ -71,61 +107,65 @@ footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-si
   </nav>
 </header>
 
-<h1>STAR Answer Auditor &amp; 2026 Voice Interview Benchmark</h1>
-<p class="lead">Check any spoken behavioral interview answer offline against failure modes measured across <strong>963 live AI voice mock interviews &amp; salary negotiations</strong> (334 unique participants, 901 parsed transcripts, CC BY 4.0).</p>
-<div class="pills">
-  <span class="pill"><strong>50.7%</strong> unclear "we" vs. "I" ownership</span>
-  <span class="pill"><strong>40.4%</strong> zero numeric proof (EN)</span>
-  <span class="pill"><strong>29.6%</strong> softened under pushback</span>
-  <span class="pill"><strong>56.8%</strong> under-explained (&lt;12 w/turn)</span>
-</div>
-
+<h1>STAR answer checker</h1>
+<p class="lead">“Tell me about a time you improved a process.” Try your answer in English or compare the two examples. Then <a href="#worksheet">practice with a partner</a>.</p>
 <div class="grid">
   <section class="card hi" aria-labelledby="auditor-h">
-    <h2 id="auditor-h">Live STAR Spoken Answer Auditor</h2>
-    <p class="sub">Runs 100% locally in your browser (mirrors <code>star_audit.py</code>, zero data leaves this page).</p>
-    <textarea id="ans" aria-label="Paste or type your spoken STAR interview answer">Before our Q4 billing migration, checkout latency spiked to 4.2 seconds and threatened $180k in weekend conversion volume. I profiled our Postgres write locks, isolated synchronous webhook logging as the bottleneck, and rejected a quick cache workaround because stale retries risked double-billing. Instead, I moved webhook emission onto an async dead-letter worker with idempotency keys in 6 hours. I cut P95 latency to 310ms, kept error rates under 0.05%, and documented the runbook for my 5-engineer squad.</textarea>
+    <h2 id="auditor-h"><label for="ans">Your interview answer</label></h2>
+    <p class="sub" id="privacy">This page checks your draft in your browser without saving or uploading it. Leave out confidential details.</p>
+    <textarea id="ans" spellcheck="false" autocomplete="off" aria-describedby="privacy" placeholder="Describe one situation, your task, what you did and what changed."></textarea>
     <div class="row">
-      <button type="button" id="ex-weak" class="sec">Load weak "we" sample</button>
-      <button type="button" id="ex-strong" class="sec">Load strong "I" sample</button>
+      <button type="button" id="ex-weak" class="sec">Try first draft</button>
+      <button type="button" id="ex-strong" class="sec">Try revision</button>
       <button type="button" id="clear-btn" class="sec">Clear</button>
     </div>
-    <div class="kpis" aria-live="polite">
-      <div class="kpi"><span>Spoken time</span><b id="k-sec">0s</b></div>
-      <div class="kpi"><span>I vs. We</span><b id="k-iw">0 / 0</b></div>
+    <noscript>Enable JavaScript for counts, or practice with the worksheet below.</noscript>
+    <div class="kpis">
+      <div class="kpi"><span>Est. time</span><b id="k-sec">0s</b></div>
+      <div class="kpi"><span>I / We</span><b id="k-iw">0 / 0</b></div>
       <div class="kpi"><span>Numbers</span><b id="k-num">0</b></div>
-      <div class="kpi"><span>Hedges</span><b id="k-hdg">0</b></div>
+      <div class="kpi"><span>Qualifiers</span><b id="k-hdg">0</b></div>
     </div>
+    <p class="sub">Time assumes 140 words per minute. Counts include pronoun forms, numbers such as years and distinct phrases such as “maybe.” They cannot measure delivery or predict hiring.</p>
     <ul class="flags" id="flags" aria-live="polite"></ul>
-  </section>
-
-  <aside class="card" aria-labelledby="bench-h">
-    <h2 id="bench-h">N = 963 Empirical Failure Rates</h2>
-    <p class="sub">Aggregate counts from <a href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.json">dataset.json</a> &amp; <a href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.csv">dataset.csv</a> (CC BY 4.0).</p>
-    <div class="bars">
-      <div class="bar-row"><div class="bar-head"><span>Under-explained (&lt;12 words/turn)</span><b>56.8% (512/901)</b></div><div class="track"><div class="fill" style="width:56.8%"></div></div></div>
-      <div class="bar-row"><div class="bar-head"><span>Unclear individual ownership</span><b>50.7% (488/963)</b></div><div class="track"><div class="fill" style="width:50.7%"></div></div></div>
-      <div class="bar-row"><div class="bar-head"><span>Weak anchoring / tradeoff clarity</span><b>47.9% (461/963)</b></div><div class="track"><div class="fill" style="width:47.9%"></div></div></div>
-      <div class="bar-row"><div class="bar-head"><span>Lacked concrete metrics / examples</span><b>42.3% (407/963)</b></div><div class="track"><div class="fill" style="width:42.3%"></div></div></div>
-      <div class="bar-row"><div class="bar-head"><span>Zero numeric proof (EN &ge;15w)</span><b>40.4% (226/560)</b></div><div class="track"><div class="fill" style="width:40.4%"></div></div></div>
-      <div class="bar-row"><div class="bar-head"><span>Softened under live pushback</span><b>29.6% (285/963)</b></div><div class="track"><div class="fill" style="width:29.6%"></div></div></div>
-      <div class="bar-row"><div class="bar-head"><span>Audible hedge words (EN &ge;15w)</span><b>23.6% (132/560)</b></div><div class="track"><div class="fill" style="width:23.6%"></div></div></div>
+    <div class="row">
+      <a class="btn primary" href="https://simuverse.ai/v2/try/?ex=interview&amp;phone=0&amp;utm_source=github_pages&amp;utm_medium=referral">Practice out loud on Simuverse →</a>
     </div>
-    <h2 style="margin-top:20px;font-size:16px">Run via CLI (Zero Setup)</h2>
-    <pre>uvx --from git+https://github.com/METAG-AI/simuverse-interview-benchmark-2026 star-audit "I cut P95 latency by 42%..."</pre>
+    <p class="sub">Opens a separate voice session. Your draft stays here.</p>
+  </section>
+  <aside class="card" id="worksheet" aria-labelledby="worksheet-title">
+    <h2 id="worksheet-title">STAR interview worksheet</h2>
+    <p>Tell me about a time you improved a process.</p>
+    <dl>
+      <dt>Situation</dt><dd>What kept going wrong, and who felt it?</dd>
+      <dt>Task</dt><dd>Which part were you responsible for?</dd>
+      <dt>Action</dt><dd>What did you change? Why that approach?</dd>
+      <dt>Result</dt><dd>What did someone see or do differently afterward?</dd>
+    </dl>
+    <p><strong>Pair exercise</strong> · Take a minute to tell the story. Your partner asks, “What would have happened without your change?” Answer in one sentence, then swap roles.</p>
+    <div class="row" hidden id="tools">
+      <button type="button" id="print">Print blank worksheet</button>
+      <button type="button" class="sec" id="copy">Copy worksheet link</button>
+    </div>
+    <p role="status" id="copied" class="sub"></p>
+    <p class="print-only">Simuverse · https://metag-ai.github.io/simuverse-interview-benchmark-2026/</p>
   </aside>
 </div>
-
-<section class="cta-box" aria-label="Practice out loud">
-  <div>
-    <h2 style="margin:0 0 6px">Text audits catch structure. Live pushback tests composure.</h2>
-    <p class="sub" style="margin:0">Say your answer out loud to an AI interviewer who follows up on every hedge—free 3-minute browser call, no sign-up, or embed our free tools on your <code>.edu</code> career portal.</p>
-  </div>
-  <div class="row" style="margin:0">
-    <a class="btn primary" href="https://simuverse.ai/v2/try/?ex=interview&amp;phone=0&amp;utm_source=github_pages&amp;utm_medium=referral">Practice out loud (free) →</a>
-    <a class="btn" href="https://simuverse.ai/embed/">Embed free .edu widgets</a>
-    <a class="btn sec" href="https://apps.apple.com/app/apple-store/id6756171550?pt=127325060&amp;ct=github_pages&amp;mt=8&amp;ppid=b9c5c031-3028-4c39-9baa-95cc4ece54e5">iPhone App</a>
-  </div>
+<details>
+  <summary>Example · How can I show my contribution without taking credit for the team?</summary>
+  <p><strong>First draft</strong> · <span id="first">We had a lot of onboarding questions. We basically improved our welcome email and things went pretty well.</span></p>
+  <p><strong>Revision</strong> · <span id="revision">New hires kept asking support for their login link. I owned the welcome email. I watched a new hire try to sign in and saw the link buried below the company policies. I moved it to the first line and asked support to test it. The next group signed in without asking for help.</span></p>
+  <p>Both examples are fictional. The revision gives a specific observation you could check. Use a number only when you can support it.</p>
+</details>
+<details>
+  <summary>Research notes · Where do these practice prompts come from?</summary>
+  <p>In the Simuverse sample, 201 of 963 rehearsals were job or behavioral interviews. The other scenarios included negotiations and sales calls. The evaluation flagged unclear individual ownership in 488/963 rehearsals across all scenarios. In a separate subset, 226/560 English transcripts of at least 15 words had no numeric proof point under the study definition.</p>
+  <p>These are rehearsal observations. The sample contains no hiring outcomes. The checker counts text patterns and cannot reproduce the study’s judgments. <a href="https://github.com/METAG-AI/simuverse-interview-benchmark-2026/blob/main/data/benchmark_2026.csv">Review the aggregate counts</a>.</p>
+</details>
+<section class="cta-box" aria-label="Career center resources">
+  <div><h2>For career centers</h2>Share the blank worksheet with students or add practice tools to your site.</div>
+  <a class="btn" href="https://simuverse.ai/embed/?utm_source=github_pages&amp;utm_medium=referral">Explore free widgets</a>
+  <a class="btn sec" href="https://apps.apple.com/app/apple-store/id6756171550?pt=127325060&amp;ct=github_pages&amp;mt=8&amp;ppid=b9c5c031-3028-4c39-9baa-95cc4ece54e5">iPhone app</a>
 </section>
 
 <footer>
@@ -137,7 +177,7 @@ footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-si
 <script>
 (function () {
   var HEDGES = /\b(kind of|sort of|maybe|basically|probably|just|pretty|hopefully|i guess|um|uh)\b/gi;
-  var WORD_RE = /[A-Za-z0-9'%$-]+/g;
+  var WORD_RE = /[A-Za-z0-9]+(?:['’.-][A-Za-z0-9]+)*/g;
   var I_RE = /\b(i|my|me|i'd|i've|i'm|myself)\b/gi;
   var WE_RE = /\b(we|our|us|we're|we've|ourselves)\b/gi;
   var NUM_RE = /\d[\d.,%$kKmMbB]*/g;
@@ -147,13 +187,27 @@ footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-si
   var kNum = document.getElementById('k-num');
   var kHdg = document.getElementById('k-hdg');
   var flagsEl = document.getElementById('flags');
-  var STRONG = ans.value;
-  var WEAK = "We kind of helped our team maybe improve onboarding, and basically we felt it went pretty well overall though there were a few delays.";
+  var STRONG = document.getElementById('revision').textContent;
+  var WEAK = document.getElementById('first').textContent;
+  var tools = document.getElementById('tools');
+  tools.hidden = false;
+  document.getElementById('print').onclick = function () { window.print(); };
+  document.getElementById('copy').onclick = async function () {
+    var url = document.querySelector('link[rel="canonical"]').href + '#worksheet';
+    var status = document.getElementById('copied');
+    try {
+      await navigator.clipboard.writeText(url);
+      status.textContent = 'Blank worksheet link copied. Your draft is excluded.';
+    } catch {
+      status.style.overflowWrap = 'anywhere';
+      status.textContent = url;
+    }
+  };
 
   function render() {
     var txt = (ans.value || '').trim();
-    var words = txt.match(WORD_RE) || [];
-    var secs = Math.round(words.length / 2.33);
+    var words = /[a-z]/i.test(txt) ? txt.match(WORD_RE) || [] : [];
+    var secs = Math.round(words.length * 60 / 140);
     var iCnt = (txt.match(I_RE) || []).length;
     var weCnt = (txt.match(WE_RE) || []).length;
     var nums = txt.match(NUM_RE) || [];
@@ -165,34 +219,38 @@ footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-si
     });
     hedges.sort();
 
-    kSec.textContent = secs + 's';
+    kSec.textContent = words.length ? Math.max(1, secs) + 's' : '—';
     kIw.textContent = iCnt + ' / ' + weCnt;
     kNum.textContent = String(nums.length);
     kHdg.textContent = String(hedges.length);
 
-    var flags = [];
+    var tips = [];
     if (!words.length) {
-      flags.push({ ok: false, text: 'Paste or type a spoken STAR answer above to run the N=963 audit.' });
+      if (txt) tips.push('The checker counts English words. You can use the worksheet in any language.');
     } else {
-      if (iCnt <= weCnt) flags.push({ ok: false, text: "OWNERSHIP RISK: 'We' >= 'I' (50.7% of mock interviews lose leverage on unclear individual ownership)." });
-      if (!nums.length) flags.push({ ok: false, text: 'MISSING NUMBERS: Zero concrete numeric proof points (40.4% of EN answers omit all numbers).' });
-      if (secs > 75) flags.push({ ok: false, text: 'RAMBLE RISK: ~' + secs + 's at 140 WPM (target 35-65s before the first follow-up).' });
-      else if (secs < 25) flags.push({ ok: false, text: 'UNDER-EXPLAINED: ~' + secs + 's at 140 WPM (add one rejected tradeoff or measurable result).' });
-      if (hedges.length) flags.push({ ok: false, text: 'HEDGING FOUND: ' + hedges.join(', ') + ' (23.6% of EN transcripts soften claims audibly).' });
-      if (!flags.length) flags.push({ ok: true, text: 'PASS: Strong ownership, concrete metrics, zero audible hedging, and crisp 140-WPM pacing.' });
+      if (iCnt <= weCnt) tips.push('Name one decision you personally made. Keep the team’s contribution clear.');
+      if (!nums.length) tips.push('What changed afterward? An observable result works even without numbers.');
+      else tips.push('Would your listener know what changed? A year or a project number alone cannot show impact.');
+      if (secs > 75) tips.push('Try dropping one sentence of background and keep the result.');
+      if (hedges.length) tips.push('Read “' + hedges.join('”, “') + '” aloud. Keep any uncertainty that matters.');
     }
-    flagsEl.innerHTML = '';
-    flags.forEach(function (f) {
+    flagsEl.replaceChildren();
+    tips.forEach(function (text) {
       var li = document.createElement('li');
-      li.className = f.ok ? 'ok' : 'warn';
-      li.textContent = f.text;
+      li.textContent = text;
       flagsEl.appendChild(li);
     });
   }
 
+  function example(text) {
+    if (ans.value.trim() && ans.value !== STRONG && ans.value !== WEAK &&
+        !window.confirm('Replace your draft with the example?')) return;
+    ans.value = text;
+    render();
+  }
   ans.addEventListener('input', render);
-  document.getElementById('ex-weak').onclick = function () { ans.value = WEAK; render(); };
-  document.getElementById('ex-strong').onclick = function () { ans.value = STRONG; render(); };
+  document.getElementById('ex-weak').onclick = function () { example(WEAK); };
+  document.getElementById('ex-strong').onclick = function () { example(STRONG); };
   document.getElementById('clear-btn').onclick = function () { ans.value = ''; render(); ans.focus(); };
   render();
 })();
