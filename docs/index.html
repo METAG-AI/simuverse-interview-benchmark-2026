@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STAR Answer Auditor &amp; 2026 Voice Interview Benchmark (N=963) · Simuverse Research</title>
+<meta name="description" content="Free offline-ready STAR behavioral interview answer auditor (140 WPM pacing, I vs. We ownership, numeric proof, hedge detection) backed by Simuverse's CC BY 4.0 benchmark of 963 live AI voice rehearsals.">
+<link rel="canonical" href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Simuverse STAR Answer Auditor (Open Benchmark Demo)","applicationCategory":"EducationalApplication","operatingSystem":"Web","url":"https://metag-ai.github.io/simuverse-interview-benchmark-2026/","sameAs":"https://simuverse.ai/tools/star-answer-builder/","isAccessibleForFree":true,"license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Simuverse","url":"https://simuverse.ai","sameAs":["https://github.com/METAG-AI/simuverse-interview-benchmark-2026","https://huggingface.co/datasets/tony-meta/benchmark_2026","https://doi.org/10.5281/zenodo.25441517","https://apps.apple.com/app/id6756171550"]}},{"@type":"Dataset","name":"Simuverse 2026 Voice Mock Interview & Negotiation Benchmark (N=963)","description":"Strictly anonymized aggregate failure-mode rates across 963 completed live AI voice mock interviews and salary negotiations (334 unique participants, 901 parsed transcripts, 560 substantive English transcripts).","identifier":"https://doi.org/10.5281/zenodo.25441517","url":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/","license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.json"}]}]}
+</script>
+<style>
+:root{--bg:#0A090D;--card:#14121A;--line:rgba(255,255,255,.1);--line2:rgba(233,207,143,.32);--text:#F5F2EB;--body:#C8C2B8;--muted:#948D82;--gold:#E9CF8F;--ok:#9CE0B9;--warn:#F3C2C8;--ui:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 15px/1.6 var(--ui);-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--gold)}
+.nav{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.14;margin:28px 0 12px;letter-spacing:-.02em}
+.lead{color:var(--body);font-size:16px;max-width:66ch;margin:0 0 22px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.pill{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:12.5px;color:var(--body)}
+.pill strong{color:var(--gold);margin-right:4px}
+.grid{display:grid;gap:20px}
+@media(min-width:820px){.grid{grid-template-columns:1.15fr .85fr;align-items:start}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card.hi{border-color:var(--line2)}
+h2{font-size:19px;margin:0 0 10px}
+.sub{color:var(--muted);font-size:13.5px;margin:0 0 14px}
+textarea{width:100%;min-height:150px;padding:14px;border-radius:12px;border:1px solid var(--line);background:#0D0B12;color:var(--text);font:400 14.5px/1.55 var(--ui);resize:vertical}
+textarea:focus{outline:none;border-color:var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line2);background:rgba(233,207,143,.12);color:var(--gold);font:600 13.5px var(--ui);cursor:pointer}
+button:hover,.btn:hover{background:rgba(233,207,143,.22);text-decoration:none}
+.btn.primary{background:var(--gold);color:#120F0A;border-color:var(--gold)}
+.btn.primary:hover{background:#f3deaa}
+button.sec,.btn.sec{background:transparent;border-color:var(--line);color:var(--body);font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 14px}
+@media(max-width:540px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{padding:11px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.kpi span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.kpi b{display:block;font-size:21px;margin-top:2px;font-variant-numeric:tabular-nums}
+.flags{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.flags li{padding:10px 12px;border-radius:11px;font-size:13.5px;border:1px solid var(--line)}
+.flags li.ok{border-color:rgba(156,224,185,.4);background:rgba(156,224,185,.08);color:var(--ok)}
+.flags li.warn{border-color:rgba(243,194,200,.35);background:rgba(243,194,200,.07);color:var(--warn)}
+.bars{display:grid;gap:12px;margin-top:12px}
+.bar-row{display:grid;gap:4px}
+.bar-head{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.bar-head b{color:var(--gold);font-variant-numeric:tabular-nums}
+.track{height:8px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
+.fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#bfa05b,var(--gold))}
+pre{margin:12px 0 0;padding:14px;border-radius:12px;background:#0D0B12;border:1px solid var(--line);overflow:auto;font:400 12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#DDD7CC}
+.cta-box{margin-top:24px;padding:24px;border-radius:18px;border:1px solid var(--line2);background:radial-gradient(120% 90% at 100% 0%,rgba(233,207,143,.1),var(--card) 68%);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="brand">Simuverse Research · Open Benchmark</span>
+  <nav class="nav" aria-label="Links">
+    <a href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/">Full Study</a>
+    <a href="https://simuverse.ai/embed/">Free .edu Widgets</a>
+    <a href="https://doi.org/10.5281/zenodo.25441517">Zenodo DOI</a>
+    <a href="https://huggingface.co/datasets/tony-meta/benchmark_2026">Hugging Face</a>
+    <a href="https://github.com/METAG-AI/simuverse-interview-benchmark-2026">GitHub</a>
+  </nav>
+</header>
+
+<h1>STAR Answer Auditor &amp; 2026 Voice Interview Benchmark</h1>
+<p class="lead">Check any spoken behavioral interview answer offline against failure modes measured across <strong>963 live AI voice mock interviews &amp; salary negotiations</strong> (334 unique participants, 901 parsed transcripts, CC BY 4.0).</p>
+<div class="pills">
+  <span class="pill"><strong>50.7%</strong> unclear "we" vs. "I" ownership</span>
+  <span class="pill"><strong>40.4%</strong> zero numeric proof (EN)</span>
+  <span class="pill"><strong>29.6%</strong> softened under pushback</span>
+  <span class="pill"><strong>56.8%</strong> under-explained (&lt;12 w/turn)</span>
+</div>
+
+<div class="grid">
+  <section class="card hi" aria-labelledby="auditor-h">
+    <h2 id="auditor-h">Live STAR Spoken Answer Auditor</h2>
+    <p class="sub">Runs 100% locally in your browser (mirrors <code>star_audit.py</code>, zero data leaves this page).</p>
+    <textarea id="ans" aria-label="Paste or type your spoken STAR interview answer">Before our Q4 billing migration, checkout latency spiked to 4.2 seconds and threatened $180k in weekend conversion volume. I profiled our Postgres write locks, isolated synchronous webhook logging as the bottleneck, and rejected a quick cache workaround because stale retries risked double-billing. Instead, I moved webhook emission onto an async dead-letter worker with idempotency keys in 6 hours. I cut P95 latency to 310ms, kept error rates under 0.05%, and documented the runbook for my 5-engineer squad.</textarea>
+    <div class="row">
+      <button type="button" id="ex-weak" class="sec">Load weak "we" sample</button>
+      <button type="button" id="ex-strong" class="sec">Load strong "I" sample</button>
+      <button type="button" id="clear-btn" class="sec">Clear</button>
+    </div>
+    <div class="kpis" aria-live="polite">
+      <div class="kpi"><span>Spoken time</span><b id="k-sec">0s</b></div>
+      <div class="kpi"><span>I vs. We</span><b id="k-iw">0 / 0</b></div>
+      <div class="kpi"><span>Numbers</span><b id="k-num">0</b></div>
+      <div class="kpi"><span>Hedges</span><b id="k-hdg">0</b></div>
+    </div>
+    <ul class="flags" id="flags" aria-live="polite"></ul>
+  </section>
+
+  <aside class="card" aria-labelledby="bench-h">
+    <h2 id="bench-h">N = 963 Empirical Failure Rates</h2>
+    <p class="sub">Aggregate counts from <a href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.json">dataset.json</a> &amp; <a href="https://simuverse.ai/research/ai-mock-interview-benchmark-2026/dataset.csv">dataset.csv</a> (CC BY 4.0).</p>
+    <div class="bars">
+      <div class="bar-row"><div class="bar-head"><span>Under-explained (&lt;12 words/turn)</span><b>56.8% (512/901)</b></div><div class="track"><div class="fill" style="width:56.8%"></div></div></div>
+      <div class="bar-row"><div class="bar-head"><span>Unclear individual ownership</span><b>50.7% (488/963)</b></div><div class="track"><div class="fill" style="width:50.7%"></div></div></div>
+      <div class="bar-row"><div class="bar-head"><span>Weak anchoring / tradeoff clarity</span><b>47.9% (461/963)</b></div><div class="track"><div class="fill" style="width:47.9%"></div></div></div>
+      <div class="bar-row"><div class="bar-head"><span>Lacked concrete metrics / examples</span><b>42.3% (407/963)</b></div><div class="track"><div class="fill" style="width:42.3%"></div></div></div>
+      <div class="bar-row"><div class="bar-head"><span>Zero numeric proof (EN &ge;15w)</span><b>40.4% (226/560)</b></div><div class="track"><div class="fill" style="width:40.4%"></div></div></div>
+      <div class="bar-row"><div class="bar-head"><span>Softened under live pushback</span><b>29.6% (285/963)</b></div><div class="track"><div class="fill" style="width:29.6%"></div></div></div>
+      <div class="bar-row"><div class="bar-head"><span>Audible hedge words (EN &ge;15w)</span><b>23.6% (132/560)</b></div><div class="track"><div class="fill" style="width:23.6%"></div></div></div>
+    </div>
+    <h2 style="margin-top:20px;font-size:16px">Run via CLI (Zero Setup)</h2>
+    <pre>uvx --from git+https://github.com/METAG-AI/simuverse-interview-benchmark-2026 star-audit "I cut P95 latency by 42%..."</pre>
+  </aside>
+</div>
+
+<section class="cta-box" aria-label="Practice out loud">
+  <div>
+    <h2 style="margin:0 0 6px">Text audits catch structure. Live pushback tests composure.</h2>
+    <p class="sub" style="margin:0">Say your answer out loud to an AI interviewer who follows up on every hedge—free 3-minute browser call, no sign-up, or embed our free tools on your <code>.edu</code> career portal.</p>
+  </div>
+  <div class="row" style="margin:0">
+    <a class="btn primary" href="https://simuverse.ai/v2/try/?ex=interview&amp;phone=0&amp;utm_source=github_pages&amp;utm_medium=referral">Practice out loud (free) →</a>
+    <a class="btn" href="https://simuverse.ai/embed/">Embed free .edu widgets</a>
+    <a class="btn sec" href="https://apps.apple.com/app/apple-store/id6756171550?pt=127325060&amp;ct=github_pages&amp;mt=8&amp;ppid=b9c5c031-3028-4c39-9baa-95cc4ece54e5">iPhone App</a>
+  </div>
+</section>
+
+<footer>
+  <span>Code: MIT · Dataset: CC BY 4.0 · DOI <a href="https://doi.org/10.5281/zenodo.25441517">10.5281/zenodo.25441517</a></span>
+  <span>Published by <a href="https://simuverse.ai/">Simuverse</a> · <a href="https://simuverse.ai/press/">Press &amp; Citation Kit</a></span>
+</footer>
+</div>
+
+<script>
+(function () {
+  var HEDGES = /\b(kind of|sort of|maybe|basically|probably|just|pretty|hopefully|i guess|um|uh)\b/gi;
+  var WORD_RE = /[A-Za-z0-9'%$-]+/g;
+  var I_RE = /\b(i|my|me|i'd|i've|i'm|myself)\b/gi;
+  var WE_RE = /\b(we|our|us|we're|we've|ourselves)\b/gi;
+  var NUM_RE = /\d[\d.,%$kKmMbB]*/g;
+  var ans = document.getElementById('ans');
+  var kSec = document.getElementById('k-sec');
+  var kIw = document.getElementById('k-iw');
+  var kNum = document.getElementById('k-num');
+  var kHdg = document.getElementById('k-hdg');
+  var flagsEl = document.getElementById('flags');
+  var STRONG = ans.value;
+  var WEAK = "We kind of helped our team maybe improve onboarding, and basically we felt it went pretty well overall though there were a few delays.";
+
+  function render() {
+    var txt = (ans.value || '').trim();
+    var words = txt.match(WORD_RE) || [];
+    var secs = Math.round(words.length / 2.33);
+    var iCnt = (txt.match(I_RE) || []).length;
+    var weCnt = (txt.match(WE_RE) || []).length;
+    var nums = txt.match(NUM_RE) || [];
+    var seen = {};
+    var hedges = [];
+    (txt.match(HEDGES) || []).forEach(function (h) {
+      var low = h.toLowerCase();
+      if (!seen[low]) { seen[low] = 1; hedges.push(low); }
+    });
+    hedges.sort();
+
+    kSec.textContent = secs + 's';
+    kIw.textContent = iCnt + ' / ' + weCnt;
+    kNum.textContent = String(nums.length);
+    kHdg.textContent = String(hedges.length);
+
+    var flags = [];
+    if (!words.length) {
+      flags.push({ ok: false, text: 'Paste or type a spoken STAR answer above to run the N=963 audit.' });
+    } else {
+      if (iCnt <= weCnt) flags.push({ ok: false, text: "OWNERSHIP RISK: 'We' >= 'I' (50.7% of mock interviews lose leverage on unclear individual ownership)." });
+      if (!nums.length) flags.push({ ok: false, text: 'MISSING NUMBERS: Zero concrete numeric proof points (40.4% of EN answers omit all numbers).' });
+      if (secs > 75) flags.push({ ok: false, text: 'RAMBLE RISK: ~' + secs + 's at 140 WPM (target 35-65s before the first follow-up).' });
+      else if (secs < 25) flags.push({ ok: false, text: 'UNDER-EXPLAINED: ~' + secs + 's at 140 WPM (add one rejected tradeoff or measurable result).' });
+      if (hedges.length) flags.push({ ok: false, text: 'HEDGING FOUND: ' + hedges.join(', ') + ' (23.6% of EN transcripts soften claims audibly).' });
+      if (!flags.length) flags.push({ ok: true, text: 'PASS: Strong ownership, concrete metrics, zero audible hedging, and crisp 140-WPM pacing.' });
+    }
+    flagsEl.innerHTML = '';
+    flags.forEach(function (f) {
+      var li = document.createElement('li');
+      li.className = f.ok ? 'ok' : 'warn';
+      li.textContent = f.text;
+      flagsEl.appendChild(li);
+    });
+  }
+
+  ans.addEventListener('input', render);
+  document.getElementById('ex-weak').onclick = function () { ans.value = WEAK; render(); };
+  document.getElementById('ex-strong').onclick = function () { ans.value = STRONG; render(); };
+  document.getElementById('clear-btn').onclick = function () { ans.value = ''; render(); ans.focus(); };
+  render();
+})();
+</script>
+</body>
+</html>

@@ -95,6 +95,19 @@ class TestStarAudit(unittest.TestCase):
         self.assertEqual(obj["sample"]["parsed_transcripts"], 901)
         self.assertEqual(obj["sample"]["substantive_english_transcripts_ge_15w"], 560)
 
+    def test_packaging_and_github_pages_demo_integrity(self) -> None:
+        pyproject = ROOT / "pyproject.toml"
+        demo = ROOT / "docs" / "index.html"
+        self.assertTrue(pyproject.exists())
+        self.assertTrue(demo.exists())
+        self.assertIn('star-audit = "star_audit:main"', pyproject.read_text(encoding="utf-8"))
+        html = demo.read_text(encoding="utf-8")
+        start = html.index('<script type="application/ld+json">') + len('<script type="application/ld+json">')
+        end = html.index("</script>", start)
+        ld = json.loads(html[start:end])
+        types = {node["@type"] for node in ld["@graph"]}
+        self.assertEqual(types, {"WebApplication", "Dataset"})
+
 
 if __name__ == "__main__":
     unittest.main()

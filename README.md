@@ -12,6 +12,7 @@ Strictly anonymized, zero-PII first-party empirical benchmark of **963 completed
 - **Permanent Academic DOI (Zenodo):** https://doi.org/10.5281/zenodo.25441517 (`10.5281/zenodo.25441517`)
 - **Hugging Face Dataset (`CC BY 4.0`, ML Croissant):** https://huggingface.co/datasets/tony-meta/benchmark_2026
 - **Press, Open Data & `.edu` Career Resource Kit:** https://simuverse.ai/press/
+- **Embeddable Free `.edu` / Blog Career Widgets (`<iframe>`):** https://simuverse.ai/embed/
 - **Browser STAR Builder & 140-WPM Auditor (Free, No Sign-Up):** https://simuverse.ai/tools/star-answer-builder/
 - **Free 60-Second Spoken Interview Readiness Score:** https://simuverse.ai/tools/interview-readiness-score/
 - **Free Salary Counteroffer Calculator & Spoken Script:** https://simuverse.ai/tools/salary-counteroffer-script/
@@ -37,7 +38,15 @@ Strictly anonymized, zero-PII first-party empirical benchmark of **963 completed
 Zero external dependencies (Python 3.10+ stdlib only):
 
 ```bash
-# Positional argument
+# 1-line instant run with uvx (no clone needed)
+uvx --from git+https://github.com/METAG-AI/simuverse-interview-benchmark-2026 star-audit \
+  "Checkout latency spiked to 4.2s before Q4 launch. I traced the lock to synchronous webhook writes, moved logging to an async queue, and cut P95 latency to 310ms in 6 hours, protecting $180k in weekend checkout volume."
+
+# Or install via pip
+pip install git+https://github.com/METAG-AI/simuverse-interview-benchmark-2026
+star-audit --file my_star_answer.txt --strict
+
+# Or run directly from checkout
 python3 star_audit.py "Checkout latency spiked to 4.2s before Q4 launch. I traced the lock to synchronous webhook writes, moved logging to an async queue, and cut P95 latency to 310ms in 6 hours, protecting $180k in weekend checkout volume."
 
 # Flag or file or stdin
@@ -45,6 +54,8 @@ python3 star_audit.py --text "Last quarter I owned..."
 python3 star_audit.py --file my_star_answer.txt --strict
 echo "I cut build times by 45%..." | python3 star_audit.py
 ```
+
+A standalone zero-dependency browser UI is also included at [`docs/index.html`](docs/index.html) (ready for GitHub Pages).
 
 Or import in Python:
 
@@ -80,7 +91,7 @@ University career centers, LibGuides, and career educators can embed the interac
 - Salary Counteroffer Script Calculator: `https://simuverse.ai/embed/salary-counteroffer-script/`
 - 60-Second Interview Readiness Score: `https://simuverse.ai/embed/interview-readiness-score/`
 
-Copy-paste iframe snippets & press kit: https://simuverse.ai/press/
+Copy-paste iframe snippets & live widget gallery: https://simuverse.ai/embed/ (press & academic citation kit: https://simuverse.ai/press/).
 
 ---
 

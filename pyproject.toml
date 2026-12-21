@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simuverse-star-audit"
+version = "1.1.0"
+description = "Zero-dependency CLI & library to audit spoken STAR behavioral interview answers against Simuverse's 2026 N=963 voice benchmark."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Simuverse Research", email = "support@simuverse.ai" }]
+keywords = [
+    "interview",
+    "star-method",
+    "mock-interview",
+    "benchmark",
+    "dataset",
+    "career",
+    "behavioral-interview",
+    "voice-ai",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Education",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+star-audit = "star_audit:main"
+
+[project.urls]
+Homepage = "https://simuverse.ai/research/ai-mock-interview-benchmark-2026/"
+Repository = "https://github.com/METAG-AI/simuverse-interview-benchmark-2026"
+"Embeddable Widgets" = "https://simuverse.ai/embed/"
+"Interactive STAR Builder" = "https://simuverse.ai/tools/star-answer-builder/"
+"Hugging Face Dataset" = "https://huggingface.co/datasets/tony-meta/benchmark_2026"
+"Zenodo DOI" = "https://doi.org/10.5281/zenodo.25441517"
+
+[tool.setuptools]
+py-modules = ["star_audit"]
