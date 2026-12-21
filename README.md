@@ -16,6 +16,7 @@ Strictly anonymized, zero-PII first-party empirical benchmark of **963 completed
 - **Browser STAR Builder & 140-WPM Auditor (Free, No Sign-Up):** https://simuverse.ai/tools/star-answer-builder/
 - **Free 60-Second Spoken Interview Readiness Score:** https://simuverse.ai/tools/interview-readiness-score/
 - **Free Salary Counteroffer Calculator & Spoken Script:** https://simuverse.ai/tools/salary-counteroffer-script/
+- **60fps Live Voice Demo Video (YouTube):** https://www.youtube.com/watch?v=J1UKHx2MtzU
 - **Live Voice Rehearsal (iPhone App & Browser, 1st Call Free):** https://simuverse.ai/ · [Apple App Store](https://apps.apple.com/app/id6756171550)
 
 ---
